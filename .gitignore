@@ -1,0 +1,16 @@
+# Local secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local environments and generated files
+.venv/
+__pycache__/
+node_modules/
+*.log
+
+# OS metadata
+.DS_Store
+Thumbs.db
